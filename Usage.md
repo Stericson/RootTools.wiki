@@ -63,7 +63,9 @@ Here you can pass the TAG you want to use for the log, the message, the type of 
 The types available are as such:
 
 1 = log.v
+
 2 = log.e
+
 3 = log.d
 
 # Checking for busybox
