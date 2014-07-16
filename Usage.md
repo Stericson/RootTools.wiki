@@ -41,13 +41,13 @@ This method handles whether or not to log the information you pass it depending 
 To use the log function you can do the following:
 
 ```java
-RootTools.log("this is a log message); //The TAG for this log will be "RootTools"
+RootTools.log("this is a log message"); //The TAG for this log will be "RootTools"
 ```
 
 OR
 
 ```java
-RootTools.log("OurTag", "this is a log message);
+RootTools.log("OurTag", "this is a log message");
 ```
 
 This method uses log.d by default since this is intended for debug code.
