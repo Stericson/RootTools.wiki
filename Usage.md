@@ -147,10 +147,19 @@ If you need to log the output from the commands you are running you can do the f
 Command command = new Command(0, "echo this is a command", "echo this is another command")
 {
 	@Override
-	public void output(int id, String line)
-	{
-            (Do something with the output here)
-	}
+        public void commandOutput(int id, String line) {
+            super.commandOutput(id, line);
+        }
+
+        @Override
+        public void commandTerminated(int id, String reason) {
+            super.commandTerminated(id, reason);
+        }
+
+        @Override
+        public void commandCompleted(int id, int exitcode) {
+            super.commandCompleted(id, exitcode);
+        }
 };
 RootTools.getShell(true).add(command);
 ```
