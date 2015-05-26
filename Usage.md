@@ -135,7 +135,7 @@ the method takes a long of how much space you need in blocks and returns true if
 Running a command as root is simple! Here is an example:
 
 ```java
-CommandCapture command = new CommandCapture(0, "echo this is a command", "echo this is another command");
+Command command = new Command(0, "echo this is a command", "echo this is another command");
 RootTools.getShell(true).add(command).waitForFinish();
 ```
 
