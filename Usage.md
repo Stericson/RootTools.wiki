@@ -136,7 +136,11 @@ Running a command as root is simple! Here is an example:
 
 ```java
 Command command = new Command(0, "echo this is a command", "echo this is another command");
-RootTools.getShell(true).add(command).waitForFinish();
+try {
+    RootTools.getShell(true).add(command);
+}catch (IOException | RootDeniedException | TimeoutException ex) {
+    ex.printStackTrace();
+}
 ```
 
 You can see that with this command you can run as many commands as you want.
