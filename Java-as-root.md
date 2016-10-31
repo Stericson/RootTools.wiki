@@ -39,7 +39,7 @@ If you are using RootTools' source code, this can be as easy as right-clicking `
 A safer, more straightforward way to run `RootClass` is to use the command line:
 
 ```java
-java -cp <path to RootTools.jar> com.stericson.RootTools.containers.RootClass
+java -cp <path to RootTools.jar> com.stericson.RootShell.containers.RootClass
 ```
 
 * Watch your step! *
