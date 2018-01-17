@@ -64,7 +64,7 @@ Short answer: no. Should we decide, in a year from now, to revert our code to GP
 
 The code you are currently using will remain licensed under the exact same terms it is today.
 
-# I have many more question
+# I have many more questions
 
 It is not our intent to write a complete FAQ that would take a complete week-end to read.
 
